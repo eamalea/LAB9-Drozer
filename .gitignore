@@ -1,0 +1,13 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp/Log files
+*.log
+*.tmp
+temp/
+preuves/activities/*.txt
+preuves/services/*.txt
+preuves/receivers/*.txt
+preuves/providers/*.txt
